@@ -65,7 +65,7 @@ DeiT-Small** (timm), not the fine-tuned checkpoints of the paper. AUROC (%):
 | Dataset | FGSM | PGD | AutoAttack | BIM | CW | DeepFool | Square |
 |---|---|---|---|---|---|---|---|
 | Tiny-ImageNet (val) | 97.82 | 97.64 | 98.45 | 97.70 | 77.04 | 53.32* | 90.40 |
-| Imagenette (val, 320px) | 95.04 | 80.68 | 84.48 | 84.02 | 54.21 | *running* | 96.23 |
+| Imagenette (val, 320px) | 95.04 | 80.68 | 84.48 | 84.02 | 54.21 | 50.36* | 96.23 |
 | Paper, Table 3 (Tiny-ImageNet, DeiT-Small) | 99.24 | 98.16 | 98.39 | 97.76 | 77.31 | 78.62 | 97.84 |
 
 \* DeepFool finds a *minimal* perturbation (most pixels change by < 1/255). Once the attacked
