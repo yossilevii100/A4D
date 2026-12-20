@@ -1,0 +1,15 @@
+torch==2.8.0          # torch >= 2.10 dropped torch.jit.load, which the OpenAI `clip` package needs
+torchvision==0.23.0
+git+https://github.com/openai/CLIP.git
+setuptools>=70,<81     # clip imports pkg_resources; install clip with --no-build-isolation
+wheel
+ftfy
+regex
+tqdm
+timm
+torchattacks==3.5.1
+scikit-learn
+pandas
+openpyxl
+matplotlib
+gradio>=6
