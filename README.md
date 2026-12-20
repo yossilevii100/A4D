@@ -64,9 +64,13 @@ DeiT-Small** (timm), not the fine-tuned checkpoints of the paper. AUROC (%):
 
 | Dataset | FGSM | PGD | AutoAttack | BIM | CW | DeepFool | Square |
 |---|---|---|---|---|---|---|---|
-| Tiny-ImageNet (val) | 97.82 | 97.64 | 98.45 | 97.70 | 77.04 | *running* | 90.40 |
+| Tiny-ImageNet (val) | 97.82 | 97.64 | 98.45 | 97.70 | 77.04 | 53.32* | 90.40 |
 | Imagenette (val, 320px) | 95.04 | 80.68 | 84.48 | 84.02 | 54.21 | *running* | 96.23 |
 | Paper, Table 3 (Tiny-ImageNet, DeiT-Small) | 99.24 | 98.16 | 98.39 | 97.76 | 77.31 | 78.62 | 97.84 |
+
+\* DeepFool finds a *minimal* perturbation (most pixels change by < 1/255). Once the attacked
+image is stored as an 8-bit image, which is what CLIP and the classifier see here, the perturbation
+mostly rounds away: the attack success rate drops to 0% and nothing is left to detect.
 
 On Tiny-ImageNet the numbers are close to the paper. On higher-resolution images
 (Imagenette) the iterative L∞ attacks are harder to detect.
